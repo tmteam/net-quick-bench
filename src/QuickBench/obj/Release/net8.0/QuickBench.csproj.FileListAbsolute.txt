@@ -1,0 +1,11 @@
+/Users/tmt/code/QuickBench/src/QuickBench/bin/Release/net8.0/QuickBench.deps.json
+/Users/tmt/code/QuickBench/src/QuickBench/bin/Release/net8.0/QuickBench.dll
+/Users/tmt/code/QuickBench/src/QuickBench/bin/Release/net8.0/QuickBench.pdb
+/Users/tmt/code/QuickBench/src/QuickBench/obj/Release/net8.0/QuickBench.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tmt/code/QuickBench/src/QuickBench/obj/Release/net8.0/QuickBench.AssemblyInfoInputs.cache
+/Users/tmt/code/QuickBench/src/QuickBench/obj/Release/net8.0/QuickBench.AssemblyInfo.cs
+/Users/tmt/code/QuickBench/src/QuickBench/obj/Release/net8.0/QuickBench.csproj.CoreCompileInputs.cache
+/Users/tmt/code/QuickBench/src/QuickBench/obj/Release/net8.0/QuickBench.dll
+/Users/tmt/code/QuickBench/src/QuickBench/obj/Release/net8.0/refint/QuickBench.dll
+/Users/tmt/code/QuickBench/src/QuickBench/obj/Release/net8.0/QuickBench.pdb
+/Users/tmt/code/QuickBench/src/QuickBench/obj/Release/net8.0/ref/QuickBench.dll
